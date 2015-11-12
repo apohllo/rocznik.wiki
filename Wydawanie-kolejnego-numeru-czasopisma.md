@@ -34,3 +34,15 @@ Proces publikacji wygląda następująco:
    * potwierdzenia finansowania publikacji
    * oświadczenia o źródłach finansowania badań 
    * oświadczeń o rolach autorów tekstów
+9. Po pewnym czasie redaktor prowadzący w WUJu przekazuje teksty do korekty redakcyjnej. Redaktorzy czytają
+   teksty i wyjaśniają wątpliwości redaktora z WUJa. Czasami wysyłają wiadomości do autorów w celu
+   wyjaśnienia swoich wątpliwości.
+10. Zebrane uwagi przesyłane są z powrotem do Wydawnictwa.
+11. Po pewnym czasie redaktor przesyła kolejną wersję tekstów. Tym razem muszą być one zaakceptowane przez 
+    autorów. Autorzy mogą zgłosić (drobne) uwagi dotyczące tekstów.
+12. Zebrane uwagi przekazywane są do Wydawnictwa.
+13. Po pewnym czasie WUJ przesyła informację, o tym, że teksty zostały opublikowane na stronie ejournals.eu
+14. Wtedy na stronie Rocznika powinna pojawić się informacja o wydaniu nowego numeru wraz z listą
+    opublikowanych artykułów.
+15. Informacja o publikacji wysyłana jest do autorów oraz do osób zapisanych na listę dyskusyjną Rocznika.
+16. Informacja o publikacji powinna również pojawić się w mediach społecznościowych (Twitter, Facebook).
