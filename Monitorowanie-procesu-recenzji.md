@@ -9,3 +9,5 @@ Redaktor korzystający z systemu powinien mieć możliwość szybkiego zorientow
 * są zgłoszone artykuły nie posiadające przypisanych recenzentów
 * recenzent nie nadesłał recenzji, pomimo faktu, że dawno już upłynął ustalony termin nadesłania recenzji
 * nie podjęto decyzji o przyjęciu bądź odrzuceniu artykułu, pomimo istnienia odpowiedniej liczby recenzji
+
+
