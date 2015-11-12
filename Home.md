@@ -12,10 +12,10 @@ Historie użytkowników to opisy różnych funkcjonalności systemu z punktu wid
 oraz scenariuszy użycia. W przeciwieństwie do konkretnych [zgoszeń](/apohllo/rocznik/issues), pozwalają
 one lepiej uchwycić ogólny obraz systemu i zrozumieć cele jakie są osiągana przez użytkowników systemu.
 
-* [Monitorowanie procesu recenzji]
-* [Wydawanie kolejnego numeru czasopisma]
-* [Przeglądanie opublikowanych numerów]
-* [Zgłaszanie artykułu do recenzji]
-* [Sporządzanie recenzji]
-* [Komunikacja z autorami i recenzentami]
-* [Sprawozdawanie przed MNiSW]
+* [[Monitorowanie procesu recenzji]]
+* [[Wydawanie kolejnego numeru czasopisma]]
+* [[Przeglądanie opublikowanych numerów]]
+* [[Zgłaszanie artykułu do recenzji]]
+* [[Sporządzanie recenzji]]
+* [[Komunikacja z autorami i recenzentami]]
+* [[Sprawozdawanie przed MNiSW]]
