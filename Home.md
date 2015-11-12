@@ -1,0 +1,21 @@
+# Cel projektu
+
+"rocznik" to system napisany w Ruby on Rails, wspierający pracę redakcji czasopisma "Rocznik Kognitywistyczny". 
+Czasopismo dostępne jest obecnie na stronach ejournals.eu oraz kognitywistyka.eu. Proces wydawniczy czasopisma
+jest dość złożony, a wymagania Ministerstwa Nauki i Szkolnictwa Wyższego związane z parametryzacją jednostek
+naukowych jeszcze bardziej go komplikują. System ma pomóc w śledzeniu procesu recenzowania zgłoszonych 
+artykułów oraz ułatwić sprawozdawanie informacji wymaganych przez ministerstwo.
+
+# Historie użytkowników
+
+Historie użytkowników to opisy różnych funkcjonalności systemu z punktu widzenia konkretnych użytkowników
+oraz scenariuszy użycia. W przeciwieństwie do konkretnych [zgoszeń](/apohllo/rocznik/issues), pozwalają
+one lepiej uchwycić ogólny obraz systemu i zrozumieć cele jakie są osiągana przez użytkowników systemu.
+
+* [Monitorowanie procesu recenzji]
+* [Wydawanie kolejnego numeru czasopisma]
+* [Przeglądanie opublikowanych numerów]
+* [Zgłaszanie artykułu do recenzji]
+* [Sporządzanie recenzji]
+* [Komunikacja z autorami i recenzentami]
+* [Sprawozdawanie przed MNiSW]
