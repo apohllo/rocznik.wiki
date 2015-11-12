@@ -1,4 +1,6 @@
-**Użytkownicy**: prof. Anna Genialna, red. Andrzej Zapracowany
+**Użytkownicy**: prof. Anna Genialna, red. Andrzej Zapracowany, doc. Zdzisław Nierozgarnięty
+
+## Przyjęcie recenzji
 
 W systemie codziennie pojawiają się nowe zgłoszenia artykułów. Red. Andrzej rwie włosy z głowy, bo znajdowanie
 recenzentów nie jest łatwe. Co więcej, zapanowanie nam procesem komunikacji jest coraz trudniejsze.
@@ -14,13 +16,25 @@ dwa odnośniki:
 
 Prof. Genialna kliknęła pierwszy link i została skierowana na stronę, z której mogła pobrać treść artykułu.
 Na tej samej stronie wprowadziła przewidywany termin sporządzenia recenzji (zgodnie z prośbą redaktorów,
-aby recenzja była wykonana w ciągu miesiąca).
+aby recenzja była wykonana w ciągu miesiąca). O tym fakcie został poinformowany red. Andrzej.
 
 Po miesiącu, prof. Genialna otrzymała automatyczne przypomnienie o tym, że zbliża się termin nadesłania
-recenzji. Ponieważ recenzja była już gotowa, prof. Genialna kliknęła na odnośniku zamieszczonym w wiadomości
+recenzji. Ponieważ recenzja była już gotowa, prof. Genialna kliknęła odnośnik zamieszczonym w wiadomości
 i wprowadziła treść recenzji wprost na stronie Rocznika. 
 
 Po wprowadzeniu recenzji przez prof. Genialną, red. Andrzej otrzymał wiadomość mejlową, że recenzja jest 
 gotowa. Przesłał podziękowania prof. Genialnej, a ponieważ była to ostatnia recenzja, na którą czekał,
 mógł podjąć decyzję, co dalej zrobić z artykułem.
 
+## Odrzucenie prośby o recenzję
+
+W tym samym dniu nadesłany został nowy artykuł do zrecenzowania pt. "Wyjaśnienie wszystkich zagadek mózgu",
+autorstwa Gala Anonima. Red. Andrzej tym razem postanowił wysłać artykuł do doc. Zdzisława Nierozgarniętego.
+Ten po otrzymaniu wiadomości z dwoma linkami wybrał opcję odrzucającą propozycję wykonania recenzji.
+Kiedy kliknął w przesłany link, w systemie pojawiła się prośba o możliwość podania nazwiska oraz adresu
+email innej osoby, która mogłaby wykonać tę recenzję. Doc. Nierozgarnięty podał adres e-mail swojej 
+koleżanki z zakładu dr Katarzyny Ambitnej, co spowodowało wysłanie informacji do red. Andrzeja.
+
+## Powtórna recenzja
+
+TODO
