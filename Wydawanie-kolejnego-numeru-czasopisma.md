@@ -49,6 +49,6 @@ Proces publikacji przyprawia red. Andrzeja o ból głowy, bowiem składa się z 
     na stronie ejournals.eu
 14. Wtedy na stronie Rocznika red. Andrzej publikuje informację o wydaniu nowego numeru wraz z listą
     opublikowanych artykułów.
-15. Informacja o publikacji wysyłana jest przez red. Andrzeja do autorów oraz do osób zapisanych
+15. Informacja o publikacji wysyłana jest przez red. Andrzeja do autorów, recenznetów oraz do osób zapisanych
     na listę dyskusyjną Rocznika.
 16. Informacja o publikacji pojawia się również w mediach społecznościowych (Twitter, Facebook).
