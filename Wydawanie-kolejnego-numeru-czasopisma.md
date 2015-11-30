@@ -21,22 +21,22 @@ Proces publikacji przyprawia red. Andrzeja o ból głowy, bowiem składa się z 
    jest wyższy niż otrzymana dotacja. Konieczne jest wtedy zmniejszeni liczby publikowanych artykułów. 
    W tej sytuacji red. Andrzej wysyła kolejną prośbę do WUJa o stworzenie kalkulacji na podstawie
    mniejszej liczby artykułów.
-8. Po otrzymaniu (ostatecznego) kosztorysu red. Andrzej przekazuje teksty WUJa. Musi on przekazać
+8. Po otrzymaniu (ostatecznego) kosztorysu red. Andrzej przekazuje teksty do WUJa. Musi on przekazać
    następujące informacje oraz dokumenty:
-   * całości tekstu w wersji elektronicznej
-   * całości tekstu w wersji drukowanej
-   * spisu treści (pol/ang)
-   * słów kluczowych w j. angielskim
-   * tytułów w j. angielskim
-   * streszczeń w j. angielskim
-   * umów podpisanych przez autorów tekstów
-   * umów podpisanych przez redaktorów
+   * teksty w wersji elektronicznej
+   * teksty w wersji drukowanej
+   * spis treści (pol/ang)
+   * słowa kluczowe w j. angielskim
+   * tytuły w j. angielskim
+   * streszczenia w j. angielskim
+   * umowy podpisane przez autorów tekstów
+   * umowy podpisane przez redaktorów
    * treści recenzji
    * zestawienia recenzentów
-   * słowa wstępnego (od redakcji)
-   * potwierdzenia finansowania publikacji
-   * oświadczenia o źródłach finansowania badań 
-   * oświadczeń o rolach autorów tekstów
+   * słowo wstępne (od redakcji)
+   * potwierdzenie finansowania publikacji
+   * oświadczenie o źródłach finansowania badań 
+   * oświadczenie o rolach autorów tekstów
 9. Po pewnym czasie red. Wojciech Leniwy (z WUJa) przekazuje teksty do korekty redakcyjnej. Red. Andrzej
    czyta teksty i wyjaśniają wątpliwości red. Wojciecha z WUJa. Czasami red. Andrzej wysyła wiadomości 
    do autorów w celu wyjaśnienia swoich wątpliwości.
