@@ -1,6 +1,6 @@
 # Cel projektu
 
-"rocznik" to system napisany w Ruby on Rails, wspierający pracę redakcji czasopisma "Rocznik Kognitywistyczny". 
+"Rocznik" to system napisany w Ruby on Rails, wspierający pracę redakcji czasopisma "Rocznik Kognitywistyczny". 
 Czasopismo dostępne jest obecnie na stronach http://ejournals.eu oraz http://kognitywistyka.eu. 
 Proces wydawniczy czasopisma
 jest dość złożony, a wymagania Ministerstwa Nauki i Szkolnictwa Wyższego związane z parametryzacją jednostek
