@@ -13,3 +13,8 @@ Joanna wypełnia formularz zawierający następujące informacje:
 * pola pozwalające wprowadzić informacje o autorach oraz ich aktualnych afiliacjach oraz ich 
   rolach w powstawaniu artykułu
 * pole na informacje o finansowaniu badań, w wyniku których powstał artykuł
+
+TODO
+
+* opisanie procesu recenzji
+* opisanie procesu publikacji
