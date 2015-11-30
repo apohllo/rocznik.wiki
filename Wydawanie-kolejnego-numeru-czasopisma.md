@@ -38,10 +38,10 @@ Proces publikacji przyprawia red. Andrzeja o ból głowy, bowiem składa się z 
    * oświadczenie o źródłach finansowania badań 
    * oświadczenie o rolach autorów tekstów
 9. Po pewnym czasie red. Wojciech Leniwy (z WUJa) przekazuje teksty do korekty redakcyjnej. Red. Andrzej
-   czyta teksty i wyjaśniają wątpliwości red. Wojciecha z WUJa. Czasami red. Andrzej wysyła wiadomości 
+   czyta teksty i wyjaśniają wątpliwości red. Wojciecha. Czasami red. Andrzej wysyła wiadomości 
    do autorów w celu wyjaśnienia swoich wątpliwości.
 10. Zebrane uwagi red. Andrzej przesyłane są z powrotem do red. Wojciecha.
-11. Po pewnym czasie red. Wojciehc przesyła kolejną wersję tekstów. 
+11. Po pewnym czasie red. Wojciech przesyła kolejną wersję tekstów. 
     Tym razem muszą być one zaakceptowane przez autorów. Przesłaniem tekstów oraz zebraniem uwag
     zajmuje się red. Andrzej.
 12. Uwagi zebrane przez red. Andrzeja przekazywane są do red. Wojciecha.
@@ -49,6 +49,6 @@ Proces publikacji przyprawia red. Andrzeja o ból głowy, bowiem składa się z 
     na stronie ejournals.eu
 14. Wtedy na stronie Rocznika red. Andrzej publikuje informację o wydaniu nowego numeru wraz z listą
     opublikowanych artykułów.
-15. Informacja o publikacji wysyłana jest przez red. Andrzeja do autorów, recenznetów oraz do osób zapisanych
+15. Informacja o publikacji wysyłana jest przez red. Andrzeja do autorów, recenzentów oraz osób zapisanych
     na listę dyskusyjną Rocznika.
 16. Informacja o publikacji pojawia się również w mediach społecznościowych (Twitter, Facebook).
