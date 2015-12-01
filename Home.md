@@ -21,3 +21,4 @@ one lepiej uchwycić ogólny obraz systemu i zrozumieć cele jakie są osiągana
 * [[Sporządzanie recenzji]]
 * [[Komunikacja z autorami i recenzentami]]
 * [[Sprawozdawanie przed MNiSW]]
+* [[Wybór recenzenta]]
