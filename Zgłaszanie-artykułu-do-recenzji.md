@@ -39,11 +39,27 @@ Po kliknięciu w link Joanna zmieniła swoje hasło na bardziej przyjazne.
 
 ## Oczekiwanie na recenzję
 
-TODO
+Joanna z niecierpliwością oczekuje informacji o wynikach procesu recenzji. Od czasu do czasu loguje się
+do systemu, żeby sprawdzić czy:
+* artykuł ma już recenzenta prowadzącego
+* artykuł jest w recenzji
+* ile recenzji jest gotowych
+
+W momencie, w którym którym obie recenzje są gotowe, Joanna dostaje wiadomość wysłaną przez system informującą
+ją o wynikach postępowania recenzyjnego. Artykuł może być w 4 stanach "końcowych":
+* artykuł został przyjęty bez modyfikacji
+* artykuł został odrzucony
+* artykuł wymaga istotnych zmian, które będą wymagały ponownej recenzji
+* artykuł wymaga niewielkich zmian, które nie wymagają powtórnej recenzji
 
 ## Nadesłanie poprawionej wersji artykułu
 
-TODO
+Artykuł Joanny wymagał pewnych zmian w treści. Joanna wprowadziła zmiany i za pośrednictwem systemu dodała
+nową wersję artykułu. Po jej przejrzeniu redaktor przesłał nową wersją artykułu do powtórnej recenzji.
+Proces śledzenia tej recenzji wygląda identycznie jak w poprzednim przypadku, z zastrzeżeniem, że 
+stanem końcowy artykułu może być:
+* artykuł przyjęty
+* artykuł odrzucony
 
 ## Finalizacja publikacji
 
