@@ -61,6 +61,15 @@ stanem końcowy artykułu może być:
 * artykuł przyjęty
 * artykuł odrzucony
 
-## Finalizacja publikacji
+## Podpisanie umowy
 
 TODO
+
+## Finalizacja publikacji
+
+Po otrzymaniu powtórnej recenzji okazało się, że artykuł Joanny został przyjęty do druku. 
+Po pewnym czasie Joanna otrzymała informację, za pośrednictwem poczty elektronicznej,
+że jej artykuł wymaga ostatecznej akceptacji.
+Ponieważ red. Leniwy wprowadził nieautoryzowane zmiany, Joanna poinformowała redakcję o pewnych
+nieścisłościach. Ich opis wprowadziła w formularzu na stronie. Po czym wyraziła zgodę na opublikowanie 
+artykułu.
