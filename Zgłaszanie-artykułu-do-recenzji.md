@@ -1,4 +1,4 @@
-Użytkownik: **Joanna Kognitywistka**
+**Użytkownik**: Joanna Kognitywistka
 
 Joanna postanowiła zgłosić artykuł do publikacji w Roczniku. Weszła na stronę czasopisma
 i bez problemu znalazła wszystkie niezbędne informacje, w szczególności szablon artykułu. Po napisaniu 
