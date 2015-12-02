@@ -1,5 +1,7 @@
 **Użytkownicy**: red. Andrzej Zapracowany (wydaje Rocznik), red. Wojciech Leniwy (pracuje w WUJu)
 
+**Etykietka**: [wydawanie](/apohllo/rocznik/labels/wydawanie)
+
 Wydawanie kolejnego numeru czasopisma wymaga interakcji red. Andrzeja z Wydawnictwem UJ. 
 Przekazanie samych tekstów
 do redakcji to nie wszystko, konieczne jest przekazanie wielu istotnych informacji, dzięki którym
