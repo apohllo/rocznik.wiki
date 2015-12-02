@@ -1,5 +1,7 @@
 **Użytkownik**: red. Andrzej Zapracowany
 
+**Kod historii**: [monitorowanie](/apohllo/rocznik/labels/monitorowanie)
+
 Monitorowanie procesu recenzji i publikacji artykułów są najważniejszymi
 zadaniami stawianymi przed systemem wspierającym
 pracę red. Andrzeja. Dzięki istnieniu systemu wie on jak długo jakieś zgłoszenie czeka na recenzję,
