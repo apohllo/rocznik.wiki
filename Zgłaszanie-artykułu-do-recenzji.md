@@ -1,5 +1,7 @@
 **Użytkownik**: Joanna Kognitywistka
 
+**Etykietka**: [zgłaszanie](/apohllo/rocznik/labels/zglaszanie)
+
 ## Przygotowanie artykułu
 
 Joanna postanowiła zgłosić artykuł do publikacji w Roczniku. Weszła na stronę czasopisma
