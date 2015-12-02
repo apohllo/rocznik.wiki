@@ -1,5 +1,7 @@
 **Użytkownik**: Joanna Kognitywistka
 
+**Etykietka**: [wydawanie](/apohllo/rocznik/labels/wydawanie)
+
 Joanna nie publikowała jeszcze w Roczniku żadnego artykułu. Ale interesuje się kognitywistyką i trafiła
 na stronę rocznik.kognitywistyka.eu dzięki temu, że wiele z interesujących ją tematów pojawia się w Roczniku,
 a strona internetowa jest dobrze indeksowana w wyszukiwarkach.
