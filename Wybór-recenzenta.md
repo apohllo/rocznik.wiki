@@ -1,5 +1,7 @@
 **Użytkownik**: red. Andrzej Zapracowany
 
+**Etykietka**: [wybór](/apohllo/rocznik/labels/wybor)
+
 Wybór recenzenta jest bardzo ważnym elementem pracy redaktora. Szybkie wybranie osób, które posiadają odpowiednie 
 kompetencje do tego, aby zrecenzować nadesłany artykuł nie jest łatwe. Naukowcy zwykle specjalizują się w dość
 wąskiej dziedzinie wiedzy i chociaż mają ogólne pojęcie o danej dyscyplinie, to niechętnie recenzują prace
