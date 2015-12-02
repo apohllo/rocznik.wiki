@@ -1,6 +1,6 @@
 **Użytkownik**: red. Andrzej Zapracowany
 
-**Zadania**: [monitorowanie](/apohllo/rocznik/labels/monitorowanie)
+**Etykietka**: [monitorowanie](/apohllo/rocznik/labels/monitorowanie)
 
 Monitorowanie procesu recenzji i publikacji artykułów są najważniejszymi
 zadaniami stawianymi przed systemem wspierającym
