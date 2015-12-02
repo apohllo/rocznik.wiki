@@ -1,5 +1,7 @@
 **Użytkownicy**: prof. Anna Genialna, red. Andrzej Zapracowany, doc. Zdzisław Nierozgarnięty
 
+**Etykietka**: [recenzowanie](/apohllo/rocznik/labels/recenzowanie)
+
 ## Przyjęcie recenzji
 
 W systemie codziennie pojawiają się nowe zgłoszenia artykułów. Red. Andrzej rwie włosy z głowy, bo znajdowanie
