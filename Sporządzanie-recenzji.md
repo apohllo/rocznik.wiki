@@ -39,4 +39,8 @@ koleżanki z zakładu dr Katarzyny Ambitnej, co spowodowało wysłanie informacj
 
 ## Powtórna recenzja
 
-TODO
+Dr Katarzyna Ambina przy wprowadzaniu recenzji zaznaczyła, że artykuł wymaga wielu poprawek i konieczne jest
+ponowne jego zrecenzowanie. Po pewnym czasi otrzymała wiadomość, że artykuł został poprawiony, wraz z odnośnikami do starej oraz nowej wersji, a także swojej wcześniejszej recenzji. Po zapoznaniu się z nową wersją artykułu dr 
+Ambitna zalogowała się do systemu i została skierowana na stronę pozwalającą na wprowadzenie nowej recenzji.
+Tym razem artykuł nadawał się do druku i dr Ambitna zaznaczyła taką opcję oraz wprowadziła uzasadnienie swojej
+decyzji.
