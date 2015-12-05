@@ -65,7 +65,10 @@ stanem końcowy artykułu może być:
 
 ## Podpisanie umowy
 
-TODO
+Po ostatecznej akceptacji do druku, nadszedł czas na wydanie numeru Rocznika, zawierającego artykuł Joanny.
+Ponieważ wydawnictwo działa zgodnie z prawem, konieczne było podpisanie umowy wydawniczej z Joanną, określającej
+jej prawa, jako autorki tekstu. Joann otrzymała informację o konieczności podpisania umowy mejlem zawierającym
+odnośnik do szablonu umowy. Po jego pobraniu Joanna wysłała podpisaną umowę na adres wydawnictwa.
 
 ## Finalizacja publikacji
 
