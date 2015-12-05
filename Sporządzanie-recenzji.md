@@ -2,8 +2,6 @@
 
 **Etykietka**: [recenzowanie](/apohllo/rocznik/labels/recenzowanie)
 
-## Przyjęcie recenzji
-
 W systemie codziennie pojawiają się nowe zgłoszenia artykułów. Red. Andrzej rwie włosy z głowy, bo znajdowanie
 recenzentów nie jest łatwe. Co więcej, zapanowanie nam procesem komunikacji jest coraz trudniejsze.
 Do nowego tekstu pt. "Dlaczego solipsyzm jest odpowiedzią na wszystkie pytania kognitywistyki?" postanowił
@@ -15,6 +13,8 @@ Prof. Genialna otrzymała wiadomość wraz z tytułem oraz streszczeniem artyku�
 dwa odnośniki:
 * pozwalający przyjąć artykuł do recenzji
 * pozwalający odrzucić propozycję wykonania recenzji
+
+## Przyjęcie recenzji
 
 Prof. Genialna kliknęła pierwszy link i została skierowana na stronę, z której mogła pobrać treść artykułu.
 Na tej samej stronie wprowadziła przewidywany termin sporządzenia recenzji (zgodnie z prośbą redaktorów,
