@@ -22,3 +22,9 @@ one lepiej uchwycić ogólny obraz systemu i zrozumieć cele jakie są osiągana
 * [[Komunikacja z autorami i recenzentami]]
 * [[Sprawozdawanie przed MNiSW]]
 * [[Wybór recenzenta]]
+
+# Praca z kodem
+
+1. Pracę z kodem rozpoczynamy od [sklonowania](https://github.com/apohllo/rocznik#fork-destination-box) repozytorium.
+2. Następnie pobieramy kod repozytorium na własny komputer:
+   `git clone ...`
