@@ -53,4 +53,4 @@ one lepiej uchwycić ogólny obraz systemu i zrozumieć cele jakie są osiągana
 9. Jeśli okaże się, że konieczne jest wprowadzenie dodatkowych zmian, to robimy to powtarzając kroki 6 i 7.
    Zmiany te od razu pojawią się w naszym *pull-requeście*.
 10. `git remote add apohllo https://github.com/apohllo/rocznik.git`
-11. `git pull --rebase apohllo master`
+11. `git pull apohllo master`
