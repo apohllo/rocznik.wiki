@@ -36,7 +36,14 @@ one lepiej uchwycić ogólny obraz systemu i zrozumieć cele jakie są osiągana
    `cd  rocznik` <br/>
    i pobieramy zależności projektu: <br/>
    `bundle`
-5. Następnie rozpoczynamy pracę nad kodem w nowym *branchu* (gałęzi kodu). Branch bierze nazwę od konkretnego
+5. Następnie rozpoczynamy pracę nad kodem w nowym *branchu* (gałęzi kodu). Gałąź bierze nazwę od konkretnego
    numeru i nazwy zgłoszenia. Przykładowo jeśli pracujemy nad zgłoszeniem #87, to tworzymy następującą 
    gałąź kodu: <br/>
    `git checkout -b 87-dodanie-nazwiska`
+6. Po zakończeniu pracy nad kodem dodajemy zmiany do lokalnego repozytorium: <br/>
+   `git add .` <br/>
+   `git commit -m "Dodanie własnego nazwiska"` <br/>
+7. Następnie wysyłamy je na githuba. Ważne jest aby *nazwa gałęzi na githubie była taka jak nazwa gałęzi lokalnej*.
+   Np. dla poprzedniego zgłoszenia polecenie to będzie wyglądało następująco: <br/>
+   `git push origin 87-dodanie-nazwiska`
+8. Następnie na stronie githuba wysyłamy tzw. *pull-request*. 
