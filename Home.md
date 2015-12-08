@@ -28,4 +28,4 @@ one lepiej uchwycić ogólny obraz systemu i zrozumieć cele jakie są osiągana
 1. Pracę z kodem rozpoczynamy od sklonowania repozytorium na własne konto na githubie. 
    Robimy to klikając guzik "fork", który znajduje się po prawej stronie na górze tej strony.
 2. Następnie pobieramy kod repozytorium na własny komputer:
-   `git clone ...`
+   `git clone <adres_repozytorium>` np. `git clone git@github.com:robson3999/rocznik.git`
