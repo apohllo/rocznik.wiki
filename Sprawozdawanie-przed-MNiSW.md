@@ -5,9 +5,10 @@
 Red. Andrzej co pewien czas (rok lub dwa lata) musi sprawozdawać przed MNiSW informacje dotyczące opublikowanych
 artykułów. Aby ułatwić ten proces, system powinien rejestrować następujące informacje
 * liczbę recenzentów spoza UJ, w stosunku do całkowitej liczby recenzentów
-* liczbę recenzentów spoza Polski, w stosunku do liczby artykułów w j. angielskim
-* całkowitą liczbę opublikowanych artykułów
-* TODO
+* liczbę recenzentów spoza Polski, w stosunku do całkowitej liczby recenzentów
+* całkowitą liczbę opublikowanych artykułów (naukowych)
+* ludział procentowy artykułów w języku angielskim
+* liczbę autorów spoza Polski, w stosunku do całkowitej liczby autorów
 
 Na stronie powinny również znaleźć się następujące informacje wymagane przez MNiSW:
 * lista recenzentów z podziałem na lata
