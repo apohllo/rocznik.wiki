@@ -28,8 +28,7 @@ one lepiej uchwycić ogólny obraz systemu i zrozumieć cele jakie są osiągana
 1. Pracę z kodem rozpoczynamy od sklonowania repozytorium na własne konto na githubie. 
    Robimy to klikając guzik "fork", który znajduje się po prawej stronie na górze tej strony.
 2. Następnie pobieramy kod repozytorium na własny komputer: <br/>
-   `git clone <adres_repozytorium>` <br/> np. `git clone git@github.com:robson3999/rocznik.git` <br/>
-   lub <br/>
+   `git clone <adres_repozytorium>` <br/> np. <br/>
    `git clone https://github.com/robson3999/rocznik.git`
 3. Przed rozpoczęciem pracy musimy upewnić się, czy mamy zainstalowaną bazę Postgres w wersji developerskiej.
    W Ubuntu instalujemy ją poleceniem <br/>
