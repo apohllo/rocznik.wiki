@@ -50,5 +50,7 @@ one lepiej uchwycić ogólny obraz systemu i zrozumieć cele jakie są osiągana
 8. Następnie na stronie githuba wysyłamy tzw. *pull-request*. Robimy to na stronie głównej *naszego projektu*,
    klikając guzik "new pull request". W formularzu po lewej stronie powinna znaleźć się gałąź 
    `master` z repozytorium `github.com/apohllo/rocznik` a po prawej nasza gałąź, w której dodaliśmy zmiany.
-9. Jeśli okaże się, że konieczene jest wprowadzenie dodatkowych zmian, to robimy to powtarzając kroki 6 i 7.
+9. Jeśli okaże się, że konieczne jest wprowadzenie dodatkowych zmian, to robimy to powtarzając kroki 6 i 7.
    Zmiany te od razu pojawią się w naszym *pull-requeście*.
+10. `git remote add apohllo https://github.com/apohllo/rocznik.git`
+11. `git pull --rebase apohllo master`
