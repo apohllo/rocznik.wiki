@@ -4,7 +4,7 @@
 
 Monitorowanie procesu recenzji i publikacji artykułów są najważniejszymi
 zadaniami stawianymi przed systemem wspierającym
-pracę red. Andrzeja. Dzięki istnieniu systemu wie on jak długo jakieś zgłoszenie czeka na recenzję #17 #40 #76 #74, czy w ogóle zgłoszenie zostało wysłane do recenzenta #, ile recenzji brakuje, które artykuły mają
+pracę red. Andrzeja. Dzięki istnieniu systemu wie on jak długo jakieś zgłoszenie czeka na recenzję, czy w ogóle zgłoszenie zostało wysłane do recenzenta, ile recenzji brakuje, które artykuły mają
 być opublikowane, na jakim etapie publikacji (korekta redakcyjna, korekta autorska) jest artykuł, etc.
 
 Red. Andrzej korzystając z systemu powinien mieć możliwość szybkiego zorientowania się o tym, że:
