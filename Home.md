@@ -25,6 +25,7 @@ one lepiej uchwycić ogólny obraz systemu i zrozumieć cele jakie są osiągana
 
 # Praca z kodem
 
-1. Pracę z kodem rozpoczynamy od [sklonowania](https://github.com/apohllo/rocznik#fork-destination-box) repozytorium.
+1. Pracę z kodem rozpoczynamy od sklonowania repozytorium na własne konto na githubie. 
+   Robimy to klikając guzik "fork", który znajduje się po prawej stronie na górze tej strony.
 2. Następnie pobieramy kod repozytorium na własny komputer:
    `git clone ...`
