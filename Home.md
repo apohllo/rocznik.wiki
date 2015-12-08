@@ -57,6 +57,6 @@ one lepiej uchwycić ogólny obraz systemu i zrozumieć cele jakie są osiągana
     zaszły w głównej gałęzi projektu, czyli apohllo/master. Pobranie zmian wymaga najpierw dodania nowego
     zdalnego repozytorium `apohllo` (wykonujemy tylko raz dla swojego repozytorium): <br/>
     `git remote add apohllo https://github.com/apohllo/rocznik.git`
-11. Następnie pobieramy zmiany z głównego repozytorium `apohllo` z gałęzi `master': <br/>
+11. Następnie pobieramy zmiany z głównego repozytorium `apohllo` z gałęzi `master`: <br/>
     `git pull apohllo master`
 12. Następnie rozwiązujemy konflikt. Po jego usunięciu powtarzamy kroki 6 i 7.
