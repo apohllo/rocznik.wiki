@@ -8,3 +8,25 @@ artykułów. Aby ułatwić ten proces, system powinien rejestrować następując
 * liczbę recenzentów spoza Polski, w stosunku do liczby artykułów w j. angielskim
 * całkowitą liczbę opublikowanych artykułów
 * TODO
+
+Na stronie powinny również znaleźć się następujące informacje wymagane przez MNiSW:
+* lista recenzentów z podziałem na lata
+* opis procedury recenzyjnej
+* kryteria oceny oraz formularz recenzji artykułu
+* tytuł
+* ISSN
+* wykaz członków rady naukowej
+* informacje dla autorów
+* informacje o redakcji czasopisma
+* spis treści każdego wydanego numeru
+* tytuł i streszczenie każdego artykułu w j. angielskim
+
+MNiSW stawia następujące wymagania:
+* autor i recenzent artykułu nie mogą być afiliowani w tej samej jednostce
+* recenzja powinna być realizowana w trybie *double-blind review*
+* recenzja musi kończyć się wnioskiem o dopuszczeniu lub odrzuceniu artykułu
+* co najmniej 50% recenzentów to osoby
+  * niebędące członkami rady naukowej
+  * niezatrudnione w redakcji czasopisma
+  * niezatrudnione w podmiocie, w którym pracuje redaktor naczelny (aktualnie UJ)
+* stabilność wydawnicza w okresie 2 lat
