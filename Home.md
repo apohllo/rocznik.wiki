@@ -32,7 +32,11 @@ one lepiej uchwycić ogólny obraz systemu i zrozumieć cele jakie są osiągana
 3. Przed rozpoczęciem pracy musimy upewnić się, czy mamy zainstalowaną bazę Postgres w wersji developerskiej.
    W Ubuntu instalujemy ją poleceniem
    `sudo apt-get install postgresql-server-dev-9.3`
-4. Po pobraniu kodu przechodzimy do katalogu `rocznik` <br/>
-   `cd  rocznik`
-   i pobieramy zależności projektu
+4. Po pobraniu kodu przechodzimy do katalogu `rocznik`: <br/>
+   `cd  rocznik` <br/>
+   i pobieramy zależności projektu: <br/>
    `bundle`
+5. Następnie rozpoczynamy pracę nad kodem w nowym *branchu* (gałęzi kodu). Branch bierze nazwę od konkretnego
+   numeru i nazwy zgłoszenia. Przykładowo jeśli pracujemy nad zgłoszeniem #87, to tworzymy następującą 
+   gałąź kodu: <br/>
+   `git checkout -b 87-dodanie-nazwiska`
