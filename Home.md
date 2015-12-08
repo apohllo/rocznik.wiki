@@ -46,4 +46,8 @@ one lepiej uchwycić ogólny obraz systemu i zrozumieć cele jakie są osiągana
 7. Następnie wysyłamy je na githuba. Ważne jest aby *nazwa gałęzi na githubie była taka jak nazwa gałęzi lokalnej*.
    Np. dla poprzedniego zgłoszenia polecenie to będzie wyglądało następująco: <br/>
    `git push origin 87-dodanie-nazwiska`
-8. Następnie na stronie githuba wysyłamy tzw. *pull-request*. 
+8. Następnie na stronie githuba wysyłamy tzw. *pull-request*. Robimy to na stronie głównej *naszego projektu*,
+   klikając guzik "new pull request". W formularzu po lewej stronie powinna znaleźć się gałąź 
+   `master` z repozytorium `github.com/apohllo/rocznik` a po prawej nasza gałąź, w której dodaliśmy zmiany.
+9. Jeśli okaże się, że konieczene jest wprowadzenie dodatkowych zmian, to robimy to powtarzając kroki 6 i 7.
+   Zmiany te od razu pojawią się w naszym *pull-requeście*.
