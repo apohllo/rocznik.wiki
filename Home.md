@@ -52,5 +52,11 @@ one lepiej uchwycić ogólny obraz systemu i zrozumieć cele jakie są osiągana
    `master` z repozytorium `github.com/apohllo/rocznik` a po prawej nasza gałąź, w której dodaliśmy zmiany.
 9. Jeśli okaże się, że konieczne jest wprowadzenie dodatkowych zmian, to robimy to powtarzając kroki 6 i 7.
    Zmiany te od razu pojawią się w naszym *pull-requeście*.
-10. `git remote add apohllo https://github.com/apohllo/rocznik.git`
-11. `git pull apohllo master`
+10. Czasami okaże się, że *pull request* nie może być automatyczne zmergowany (informuje o tym komunikat na 
+    stronie tworzenia *pull requestu*). Wtedy konieczne jest dostosowanie własnego kodu do zmian, które
+    zaszły w głównej gałęzi projektu, czyli apohllo/master. Pobranie zmian wymaga najpierw dodania nowego
+    zdalnego repozytorium `apohllo` (wykonujemy tylko raz dla swojego repozytorium): <br/>
+    `git remote add apohllo https://github.com/apohllo/rocznik.git`
+11. Następnie pobieramy zmiany z głównego repozytorium `apohllo` z gałęzi `master': <br/>
+    `git pull apohllo master`
+12. Następnie rozwiązujemy konflikt. Po jego usunięciu powtarzamy kroki 6 i 7.
