@@ -10,10 +10,10 @@ i bez problemu znalazła wszystkie niezbędne informacje:
 * wymaganiach dotyczących redagowania artykułu
 * zasadach oceniania artykułu
 * liczbę punktów ministerialnych w kolejnych latach
-* zakresie tematycznym czasopisma
-* procesie redakcyjnym
-* indeksowaniu w bazach publikacji naukowych
-* zasadach etycznych związanych z przygotowaniem publikacji
+* zakres tematyczny czasopisma
+* proces redakcyjny
+* indeksowanie czasopisma w bazach publikacji naukowych
+* zasady etyczne związane z przygotowaniem publikacji
 
 ## Nadesłanie artykułu
 
