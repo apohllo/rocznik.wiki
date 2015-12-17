@@ -7,7 +7,7 @@ artykułów. Aby ułatwić ten proces, system powinien rejestrować następując
 * liczbę recenzentów spoza UJ, w stosunku do całkowitej liczby recenzentów
 * liczbę recenzentów spoza Polski, w stosunku do całkowitej liczby recenzentów
 * całkowitą liczbę opublikowanych artykułów (naukowych)
-* ludział procentowy artykułów w języku angielskim
+* udział procentowy artykułów w języku angielskim
 * liczbę autorów spoza Polski, w stosunku do całkowitej liczby autorów
 
 Na stronie powinny również znaleźć się następujące informacje wymagane przez MNiSW:
