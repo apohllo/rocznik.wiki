@@ -13,7 +13,7 @@ nadesłanego artykułu. Można tutaj wyróżnić trzy schematy:
 * wyszukiwanie wśród osób, które już recenzowały dla Rocznika
 * wyszukiwanie wśród osób, które wcześniej nie recenzowały dla Rocznika
 
-W obu przypadkach najszybszym sposobem wyszukania recenzenta jest znalezienie tekstów, z którymi "miał
+We wszystkich przypadkach najszybszym sposobem wyszukania recenzenta jest znalezienie tekstów, z którymi "miał
 on/ona" do czynienia - zarówno jako autor, bądź recenzent. W pierwszym przypadku mogą to być teksty
 zgłoszone do Rocznika, bądź teksty opublikowane przez autora, np. na jego stronie internetowej.
 W drugim przypadku mogą to być tylko teksty zrecenzowane dla Rocznika, ponieważ prawie nigdy nie podaje
