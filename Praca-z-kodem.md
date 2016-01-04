@@ -4,8 +4,7 @@
    `git clone <adres_repozytorium>` <br/> np. <br/>
    `git clone https://github.com/robson3999/rocznik.git`
 3. Przed rozpoczęciem pracy musimy upewnić się, czy mamy zainstalowaną bazę Postgres w wersji developerskiej.
-   W Ubuntu instalujemy ją poleceniem <br/>
-   `sudo apt-get install postgresql-server-dev-9.3 libpq-dev` 
+   [[Konfiguracja-Postgresa]]
 4. Po pobraniu kodu przechodzimy do katalogu `rocznik`: <br/>
    `cd  rocznik` <br/>
    i pobieramy zależności projektu: <br/>
