@@ -21,7 +21,7 @@ Konfiguracja bazy danych Postgres odbywa się następująco:
    `exit`
 9. Restartujemy serwer: <br/>
    `sudo service postgresql restart`
-10. Łączymy się z bazą
+10. Łączymy się z bazą: <br/>
    `psql -U kognitywistyka kognitywistyka_developemnt`
 11. Sprawdzamy, czy bazy zostały utworzone poprawnie:
    `\l` <br/>
