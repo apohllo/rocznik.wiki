@@ -17,11 +17,13 @@ Konfiguracja bazy danych Postgres odbywa się następująco:
    `local all all peer` <br/>
    na <br/>
    `local all all trust`
-9. Wylogowujemy się z użytkownika `postgres`: <br/>
+8. Wylogowujemy się z użytkownika `postgres`: <br/>
    `exit`
-8. Łączymy się z bazą
+9. Restartujemy serwer: <br/>
+   `sudo service postgresql restart`
+10. Łączymy się z bazą
    `psql -U kognitywistyka kognitywistyka_developemnt`
-5. Sprawdzamy, czy bazy zostały utworzone poprawnie:
+11. Sprawdzamy, czy bazy zostały utworzone poprawnie:
    `\l` <br/>
    Wynik dla pozycji `kognitywistyka_developemnt` i `kognitywistyka_test` *musi być* identyczny jak niżej: <br/>
 ```
