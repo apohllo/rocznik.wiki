@@ -1,6 +1,6 @@
 Konfiguracja bazy danych Postgres odbywa się następująco:
 
-1. Instalacja: <br/>
+1. Instalujemy postgresa: <br/>
    `sudo apt-get install postgresql-server-dev-9.3 libpq-dev` 
 2. Tworzymy nową bazę: <br/>
    `sudo initdb --locale=pl_PL`
