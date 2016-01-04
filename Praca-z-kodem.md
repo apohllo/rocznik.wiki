@@ -25,7 +25,7 @@
    Zmiany te od razu pojawią się w naszym *pull-requeście*.
 10. Czasami okaże się, że *pull request* nie może być automatyczne zmergowany (informuje o tym komunikat na 
     stronie tworzenia *pull requestu*). Wtedy konieczne jest dostosowanie własnego kodu do zmian, które
-    zaszły w głównej gałęzi projektu, czyli apohllo/master. Pobranie zmian wymaga najpierw dodania nowego
+    zaszły w głównej gałęzi projektu, czyli `apohllo/master`. Pobranie zmian wymaga najpierw dodania nowego
     zdalnego repozytorium `apohllo` (wykonujemy tylko raz dla swojego repozytorium): <br/>
     `git remote add apohllo https://github.com/apohllo/rocznik.git`
 11. Następnie pobieramy zmiany z głównego repozytorium `apohllo` z gałęzi `master`: <br/>
