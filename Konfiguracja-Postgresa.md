@@ -25,7 +25,7 @@ Konfiguracja bazy danych Postgres odbywa się następująco:
    `psql -U kognitywistyka kognitywistyka_development`
 11. Sprawdzamy, czy bazy zostały utworzone poprawnie:
    `\l` <br/>
-   Wynik dla pozycji `kognitywistyka_developemnt` i `kognitywistyka_test` *musi być* identyczny jak niżej: <br/>
+   Wynik dla pozycji `kognitywistyka_development` i `kognitywistyka_test` *musi być* identyczny jak niżej: <br/>
 ```
                                              List of databases
             Name            |     Owner      | Encoding |   Collate   |    Ctype    |   Access privileges   
