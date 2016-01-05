@@ -5,7 +5,7 @@ Konfiguracja bazy danych Postgres odbywa się następująco:
 2. Usuwamy istniejąca bazę danych: <br/>
    `sudo pg_dropcluster --stop 9.3 main`
 3. Tworzymy nową bazę danych: <br/>
-   `pg_createcluster --start --locale=pl_PL.UTF-8 9.3 main`
+   `sudo pg_createcluster --start --locale=pl_PL.UTF-8 9.3 main`
 4. Zmieniamy użytkownika na postgres: <br/>
    `sudo su postgres`
 5. Tworzymy nowego użytkownika w bazie Postgres: <br/>
@@ -22,7 +22,7 @@ Konfiguracja bazy danych Postgres odbywa się następująco:
 9. Restartujemy serwer: <br/>
    `sudo service postgresql restart`
 10. Łączymy się z bazą: <br/>
-   `psql -U kognitywistyka kognitywistyka_developemnt`
+   `psql -U kognitywistyka kognitywistyka_development`
 11. Sprawdzamy, czy bazy zostały utworzone poprawnie:
    `\l` <br/>
    Wynik dla pozycji `kognitywistyka_developemnt` i `kognitywistyka_test` *musi być* identyczny jak niżej: <br/>
