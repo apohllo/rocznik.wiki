@@ -12,6 +12,9 @@
    numeru i nazwy zgłoszenia. Przykładowo jeśli pracujemy nad zgłoszeniem #87, to tworzymy następującą 
    gałąź kodu: <br/>
    `git checkout -b 87-dodanie-nazwiska`
+5. Po zaimplementowaniu nowej funkcjonalności pamiętamy o tym, żeby napisać i uruchomić testy, które
+   weryfikują poprawność jej działania. Testy uruchamiane są za pomocą polecenia: <br/>
+   `rake`
 6. Po zakończeniu pracy nad kodem dodajemy zmiany do lokalnego repozytorium: <br/>
    `git add .` <br/>
    `git commit -m "Dodanie własnego nazwiska"` <br/>
