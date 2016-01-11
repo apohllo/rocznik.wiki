@@ -10,6 +10,8 @@ Konfiguracja bazy danych Postgres odbywa się następująco:
    `sudo su postgres`
 5. Tworzymy nowego użytkownika w bazie Postgres: <br/>
    `psql -c 'create user kognitywistyka;' -U postgres` 
+5. Pozwalamy użytkownikowi na tworzenie baz danych: <br/>
+   `psql -c 'alter user kognitywistyka createdb;' -U postgres`
 6. Tworzymy dwie bazy danych - do developmentu i testowania: <br/>
    `psql -c 'create database kognitywistyka_development owner kognitywistyka;' -U postgres` <br/>
    `psql -c 'create database kognitywistyka_test owner kognitywistyka;' -U postgres`
