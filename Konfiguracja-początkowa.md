@@ -11,7 +11,7 @@ do właściwego stanu.
    tytuł: `Rocznik kognitywistyczny`  <br/>
    domena: `localhost` <br/>
    adres e-mail: `admin@localhost.com` <br/>
-6. W panelu administracyjnym *Storytime* klikamy na ikonie zębatki
+6. W panelu administracyjnym *Storytime* klikamy na *ikonie zębatki* i wybieramy pozycję `Site settings`
 7. W formularzu odnajdujemy pozycję `layout` i w menu wybieramy `application`
 8. Klikamy `Save` i zamykamy formularz
 9. Wracamy pod adres `localhost:3000` - powinien być widoczny właściwy layout
