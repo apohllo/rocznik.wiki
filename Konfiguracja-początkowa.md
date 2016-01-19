@@ -1,4 +1,4 @@
-Przy pierwszym uruchomieniu systemu (lub po usunięciu bazy danych) konieczne jest doprowadzenie systemu
+Przy pierwszym uruchomieniu systemu (lub po usunięciu bazy danych) konieczne jest doprowadzenie go
 do właściwego stanu. 
 
 1. Uruchamiamy system za pomocą polecenia: <br/>
