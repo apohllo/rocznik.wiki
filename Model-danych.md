@@ -1,4 +1,4 @@
-![Model danych](https://drive.google.com/uc?export=view?&id=0B1z5Gw_Jg8sNZGpabmJ4LVphQUk)
+![Model danych](https://drive.google.com/uc?export=view?&id=0B1z5Gw_Jg8sNTFhjSmlUQWl5ZFk)
 
 ### Person - Osoba
 
