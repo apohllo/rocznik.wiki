@@ -12,3 +12,4 @@ artykułów oraz ułatwić sprawozdawanie informacji wymaganych przez ministerst
 * [[Historie użytkowników]]
 * [[Praca z kodem]]
 * [[Model danych]]
+* [[Konfiguracja początkowa]]
