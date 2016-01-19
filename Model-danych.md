@@ -45,3 +45,11 @@ opublikowane w danym numerze.
 Autorzy są uporządkowani względem pozycji (`position`). Wyróżniony jest również jeden autor 
 korespondujący (`corresponing`) - osoba odpowiedzialna za korespondencję z redakcją.
 
+### Affiliation - afiliacja
+
+`Affiliation` reprezentuje afiliację, czyli powiązanie autora z jednostką w której prowadzi on pracę badawczą.
+Zazwyczaj jednostki niższego rzędu (wydziały, instytuty - `Department`) przynależą do jednostek wyższego
+rzędu (uniwersytety, akademie - `Institution`), które znajdują się w określonych krajach (`Country`). 
+W przypadku badania konfliktu afiliacji realizowane jest to na poziomie instytucji (`Institution`).
+Afiliacja może mieć również określone ramy czasowe (`year from`, `year to`), ale zazwyczaj wartości te nie są
+przypisane, co oznacza, że dana afiliacja jest *aktualna*.
