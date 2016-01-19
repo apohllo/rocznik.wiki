@@ -16,9 +16,9 @@ do właściwego stanu.
 8. Klikamy `Save` i zamykamy formularz
 9. Wracamy pod adres `localhost:3000` - powinien być widoczny właściwy layout
 10. W konsoli w katalogu rocznik uruchamiamy polecenie: <br/>
-    rails c
+    `rails c`
 11. W uruchomionej konsoli Rails wywołujemy polecenie: <br/>
-    User.first.update_attributes(admin: true)
+    `User.first.update_attributes(admin: true)`
 12. Odświeżamy stronę `locahost:3000` - powinno być widoczne menu administratora
 
 Przy tak skonfigurowanym systemie można pracować nad poszczególnymi zadaniami.
