@@ -11,5 +11,6 @@ artykułów oraz ułatwić sprawozdawanie informacji wymaganych przez ministerst
 
 * [[Historie użytkowników]]
 * [[Praca z kodem]]
+* [[Konfiguracja Postgresa]]
 * [[Model danych]]
 * [[Konfiguracja początkowa]]
