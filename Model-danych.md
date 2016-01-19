@@ -25,6 +25,13 @@ który zawiera treść artykułu. Sama wersja przypisana jest do zgłoszenia ora
 Nie każda wersja jest jednak oceniana - 
 np. pierwsza wersja zawiera zwykle imiona i nazwiska autorów, a do oceny wysyłana jest wersja zanonimizowana.
 
+### Article - Opublikowany artykuł
+
+`Article` reprezentuje artykuł, który będzie lub został opublikowany. Jest to osobny model od `Submission`,
+ponieważ nie każde zgłoszenie zostanie opublikowane. Ponadto artykuł ma swoje osobne stany (1 korekta, 2 korekta,
+etc.) oraz cechy (np. autorzy otrzymali umowy, numer DOI etc.), co lepiej reprezentować w odrębnym modelu. 
+Odpowiednie metody (np. dane autorów) będą delegowane do obiektu `Submission`.
+
 ### Review - Recenzja
 
 `Review` reprezentuje recenzję, czyli ocenę wartości merytorycznej artykułu dokonywaną przez recenzenta (`Person`).
