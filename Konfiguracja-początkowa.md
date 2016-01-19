@@ -5,12 +5,12 @@ do właściwego stanu.
    `rails s`
 2. Otwieramy przeglądarkę pod adresem `localhost:3000`
 4. Zakładamy konto administratora, np. <br/>
-   login: `admin@locahost.com`
-   password: `asdfasdf`
-5. Określamy meta-dane strony:
-   tytuł: `Rocznik kognitywistyczny`
-   domena: `localhost`
-   adres e-mail: `admin@localhost.com`
+   login: `admin@locahost.com` <br/>
+   password: `asdfasdf` 
+5. Określamy meta-dane strony: <br/>
+   tytuł: `Rocznik kognitywistyczny`  <br/>
+   domena: `localhost` <br/>
+   adres e-mail: `admin@localhost.com` <br/>
 6. W panelu administracyjnym *Storytime* klikamy na ikonie zębatki
 7. W formularzu odnajdujemy pozycję `layout` i w menu wybieramy `application`
 8. Klikamy `Save` i zamykamy formularz
