@@ -4,6 +4,8 @@ Konfiguracja bazy danych Postgres odbywa się następująco:
    `sudo apt-get install postgresql-server-dev-9.3 postgresql-9.3 libpq-dev` 
 2. Usuwamy istniejąca bazę danych: <br/>
    `sudo pg_dropcluster --stop 9.3 main`
+2. Dodajemy polskie *locale*: <br/>
+   `sudo locale-gen pl_PL.UTF-8 `
 3. Tworzymy nową bazę danych: <br/>
    `sudo pg_createcluster --start --locale=pl_PL.UTF-8 9.3 main`
 4. Zmieniamy użytkownika na postgres: <br/>
