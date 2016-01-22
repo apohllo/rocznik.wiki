@@ -36,6 +36,6 @@ Konfiguracja bazy danych Postgres odbywa się następująco:
             Name            |     Owner      | Encoding |   Collate   |    Ctype    |   Access privileges   
 ----------------------------+----------------+----------+-------------+-------------+-----------------------
  kognitywistyka_development | kognitywistyka | UTF8     | pl_PL.UTF-8 | pl_PL.UTF-8 | 
+ kognitywistyka_test        | kognitywistyka | UTF8     | pl_PL.UTF-8 | pl_PL.UTF-8 | 
  postgres                   | postgres       | UTF8     | pl_PL.UTF-8 | pl_PL.UTF-8 | 
- rocznik_test               | kognitywistyka | UTF8     | pl_PL.UTF-8 | pl_PL.UTF-8 | 
 ```
