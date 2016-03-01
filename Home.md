@@ -14,3 +14,4 @@ artykułów oraz ułatwić sprawozdawanie informacji wymaganych przez ministerst
 * [[Konfiguracja Postgresa]]
 * [[Model danych]]
 * [[Konfiguracja początkowa]]
+* [[FAQ]]
