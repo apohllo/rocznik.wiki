@@ -28,9 +28,9 @@ Proces publikacji przyprawia red. Andrzeja o ból głowy, bowiem składa się z 
    * teksty w wersji elektronicznej
    * teksty w wersji drukowanej
    * spis treści (pol/ang)
-   * słowa kluczowe w j. angielskim
-   * tytuły w j. angielskim
-   * streszczenia w j. angielskim
+   * słowa kluczowe w j. angielskim ✔
+   * tytuły w j. angielskim ✔
+   * streszczenia w j. angielskim ✔
    * umowy podpisane przez autorów tekstów
    * umowy podpisane przez redaktorów
    * treści recenzji
