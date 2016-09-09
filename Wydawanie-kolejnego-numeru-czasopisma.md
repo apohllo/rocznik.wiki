@@ -34,7 +34,7 @@ Proces publikacji przyprawia red. Andrzeja o ból głowy, bowiem składa się z 
    * umowy podpisane przez autorów tekstów
    * umowy podpisane przez redaktorów
    * treści recenzji ✔
-   * zestawienia recenzentów
+   * zestawienia recenzentów ✔
    * słowo wstępne (od redakcji)
    * potwierdzenie finansowania publikacji
    * oświadczenie o źródłach finansowania badań 
