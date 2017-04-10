@@ -8,6 +8,17 @@
    `cd  rocznik` <br/>
    i pobieramy zależności projektu: <br/>
    `bundle`
+4. Następnie konfigurujemy bazę danych oraz ładujemy do nie przykładowe dane: <br/>
+   `rake db:migrate` <br/>
+   `rake db:seed` <br/>
+4. Jeśli ten krok powiedzie się, to powinniśmy móc uruchomić aplikację: <br/>
+   `rails s` 
+4. Strona dostępna jest pod adresem: http://localhost:3000 <br/>
+   Dane do logowania to: <br/>
+   login: `admin@admin.com` <br/>
+   hasło: `asdfasdf`
+4. Po weryfikacji działania strony przerywamy je wprowadzając kombinację `Ctrl+C` (w konsoli - tam gdzie
+   wywołaliśmy poleceni `rails s`).
 5. Następnie rozpoczynamy pracę nad kodem w nowym *branchu* (gałęzi kodu). Gałąź bierze nazwę od konkretnego
    numeru i nazwy zgłoszenia. Przykładowo jeśli pracujemy nad zgłoszeniem #87, to tworzymy następującą 
    gałąź kodu: <br/>
