@@ -35,7 +35,7 @@
 8. Następnie na stronie githuba wysyłamy tzw. *pull-request*. Robimy to na stronie głównej *naszego projektu*,
    klikając guzik "new pull request". W formularzu po lewej stronie powinna znaleźć się gałąź 
    `master` z repozytorium `github.com/apohllo/rocznik` a po prawej nasza gałąź, w której dodaliśmy zmiany.
-9. Jeśli okaże się, że konieczne jest wprowadzenie dodatkowych zmian, to robimy to powtarzając kroki 6 i 7.
+9. Jeśli okaże się, że konieczne jest wprowadzenie dodatkowych zmian, to robimy to powtarzając kroki 11 i 12.
    Zmiany te od razu pojawią się w naszym *pull-requeście*.
 10. Czasami okaże się, że *pull request* nie może być automatyczne zmergowany (informuje o tym komunikat na 
     stronie tworzenia *pull requestu*). Wtedy konieczne jest dostosowanie własnego kodu do zmian, które
@@ -44,4 +44,4 @@
     `git remote add apohllo https://github.com/apohllo/rocznik.git`
 11. Następnie pobieramy zmiany z głównego repozytorium `apohllo` z gałęzi `master`: <br/>
     `git pull apohllo master`
-12. Następnie rozwiązujemy konflikt. Po jego usunięciu powtarzamy kroki 6 i 7.
+12. Następnie rozwiązujemy konflikt. Po jego usunięciu powtarzamy kroki 11 i 12.
